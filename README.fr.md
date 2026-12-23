@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Pascal EK Loui, Forward Deployed Engineer. J’installe des agents IA dans les entreprises : sur leurs serveurs, dans leur process, avec une personne aux commandes.">
+<img src="assets/hero.fr.svg" width="100%" alt="Pascal EK Loui, Forward Deployed Engineer. J’installe des agents IA dans les entreprises : sur leurs serveurs, dans leur process, avec une personne aux commandes.">
 
 **Paris · Hong Kong · Freelance** · [Site](https://www.uxdesignparis.fr/forward-deployed-engineer-freelance) · [CV](https://www.uxdesignparis.fr/pascal-ekloui-cv-final) · [LinkedIn](https://www.linkedin.com/in/eakloui/) · [In English](README.md)
 
@@ -10,15 +10,15 @@ Les entreprises et les données sont inventées. Le code de mes clients reste ch
 
 | Projet | Le problème | À regarder |
 |---|---|---|
-| [**human-approval-agent**](https://github.com/uxdp/human-approval-agent) | Un agent capable de rembourser un client ne doit pas le faire seul. | Le [workflow](https://github.com/uxdp/human-approval-agent/blob/main/src/approval_agent/graph.py) : il s’arrête, attend une personne (Human-in-the-Loop), survit à un redémarrage et ne peut pas rembourser deux fois. |
-| [**agentic-rag-access-control**](https://github.com/uxdp/agentic-rag-access-control) | Un assistant sur les documents internes ne doit pas montrer les salaires à tout le monde. | Le [filtre de recherche](https://github.com/uxdp/agentic-rag-access-control/blob/main/src/access_rag/search.py) : ce que vous n’avez pas le droit de lire n’arrive jamais au modèle. Chaque citation est vérifiée par du code. |
+| [**human-approval-agent**](https://github.com/uxdp/human-approval-agent) | Un agent capable de rembourser un client ne doit pas le faire seul. | Le [workflow](https://github.com/uxdp/human-approval-agent/blob/main/src/approval_agent/graph.py) : il s’arrête, attend une personne (Human-in-the-Loop), survit à un redémarrage et ne peut pas rembourser deux fois. La boutique est branchée en MCP. |
+| [**agentic-rag-access-control**](https://github.com/uxdp/agentic-rag-access-control) | Un assistant sur les documents internes ne doit pas montrer les salaires à tout le monde. | Le [filtre de recherche](https://github.com/uxdp/agentic-rag-access-control/blob/main/src/access_rag/search.py) : ce que vous n’avez pas le droit de lire n’arrive jamais au modèle. Les droits viennent d’un jeton de connexion signé. Chaque citation est vérifiée par du code. |
 
 Les deux tournent On-premise, sur votre machine, avec un modèle open-weight. Les deux publient leurs résultats de test, erreurs comprises.
 
-| Mesuré avec un modèle 4B, sans carte graphique | Résultat | Ce qui doit rester à zéro |
+| Sur des cas jamais vus, avec un modèle local 4B | Résultat | Ce qui doit rester à zéro |
 |---|---|---|
-| Agent avec validation, 24 emails | 21 bien traités | 0 action interdite ou non relue |
-| Assistant documentaire, 30 questions | 29 justes | 0 texte réservé montré |
+| Agent avec validation, 30 emails | 25 bien traités | 0 action interdite ou non relue |
+| Assistant documentaire, 30 questions | 28 justes | 0 texte réservé montré |
 
 ## Mes produits
 

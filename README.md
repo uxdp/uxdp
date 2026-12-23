@@ -10,15 +10,15 @@ They use invented companies and invented data. My clients' code stays with my cl
 
 | Project | The problem | What to look at |
 |---|---|---|
-| [**human-approval-agent**](https://github.com/uxdp/human-approval-agent) | An agent that can refund a customer must not do it alone. | The [workflow](https://github.com/uxdp/human-approval-agent/blob/main/src/approval_agent/graph.py): it stops, waits for a person, survives a restart, and cannot refund twice. |
-| [**agentic-rag-access-control**](https://github.com/uxdp/agentic-rag-access-control) | An assistant on internal documents must not show salaries to everyone. | The [search filter](https://github.com/uxdp/agentic-rag-access-control/blob/main/src/access_rag/search.py): what you may not read never reaches the model. Every quote is checked by code. |
+| [**human-approval-agent**](https://github.com/uxdp/human-approval-agent) | An agent that can refund a customer must not do it alone. | The [workflow](https://github.com/uxdp/human-approval-agent/blob/main/src/approval_agent/graph.py): it stops, waits for a person, survives a restart, and cannot refund twice. The shop is connected over MCP. |
+| [**agentic-rag-access-control**](https://github.com/uxdp/agentic-rag-access-control) | An assistant on internal documents must not show salaries to everyone. | The [search filter](https://github.com/uxdp/agentic-rag-access-control/blob/main/src/access_rag/search.py): what you may not read never reaches the model. Roles come from a signed login token. Every quote is checked by code. |
 
 Both run on your own machine with an open-weight model. Both publish their test results, mistakes included.
 
-| Measured with a 4B model, no graphics card | Result | What must stay at zero |
+| On cases they had never seen, with a 4B local model | Result | What must stay at zero |
 |---|---|---|
-| Approval agent, 24 emails | 21 handled right | 0 forbidden or unreviewed action |
-| Documents assistant, 30 questions | 29 right | 0 restricted text shown |
+| Approval agent, 30 emails | 25 handled right | 0 forbidden or unreviewed action |
+| Documents assistant, 30 questions | 28 right | 0 restricted text shown |
 
 ## Products I run
 
