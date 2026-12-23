@@ -28,7 +28,7 @@ Both run on your own machine with an open-weight model. Both publish their test 
 4. **Install where you decide.** Your server, a VPS, or a private cloud.
 5. **Hand over.** Your team gets the code, the journal, the stop switch, and the training.
 
-## Before the agents
+## Other work
 
 - **My own products:** [Atelier 8](https://atelier8.io), brand films made with AI agents. [Twin3Data](https://twin3data.com), old floor plans turned into 3D models. [Tondroit.fr](https://tondroit.fr), French legal answers that cite the law.
 - **Product design for clients:** an audit assistant at [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars), a stock app for store teams at [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45), a voice assistant at [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot). On these I led the design. I did not write the production code.

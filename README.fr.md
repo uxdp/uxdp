@@ -28,7 +28,7 @@ Les deux tournent On-premise, sur votre machine, avec un modèle open-weight. Le
 4. **Installer où vous le décidez.** Votre serveur, un VPS ou un cloud privé.
 5. **Transmettre.** Votre équipe reçoit le code, le journal, le bouton d’arrêt et la formation.
 
-## Avant les agents
+## Mes autres travaux
 
 - **Mes produits :** [Atelier 8](https://atelier8.io), des films de marque réalisés avec des agents IA. [Twin3Data](https://twin3data.com), d’anciens plans transformés en maquettes 3D. [Tondroit.fr](https://tondroit.fr), des réponses juridiques qui citent la loi.
 - **Design produit pour des clients :** un assistant d’audit chez [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars), une application de stock pour les équipes en magasin chez [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45), un assistant vocal chez [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot). J’en ai mené la conception. Je n’ai pas écrit le code de production.
