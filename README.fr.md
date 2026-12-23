@@ -6,7 +6,7 @@ Je m’assois avec les personnes qui font le travail, je note ce qu’elles font
 
 ## Deux projets que vous pouvez lancer
 
-Les entreprises et les données sont inventées. Le code de mes clients reste chez mes clients.
+Les entreprises et les données sont inventées. Le code de mes clients reste chez mes clients. **Conçu par moi, codé avec Claude Code.**
 
 | Projet | Le problème | À regarder |
 |---|---|---|

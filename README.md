@@ -6,7 +6,7 @@ I sit with the people who do the work, write down what they really do, then inst
 
 ## Two projects you can run
 
-They use invented companies and invented data. My clients' code stays with my clients.
+They use invented companies and invented data. My clients' code stays with my clients. **Designed by me, coded with Claude Code.**
 
 | Project | The problem | What to look at |
 |---|---|---|
