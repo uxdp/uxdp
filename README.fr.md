@@ -20,6 +20,16 @@ Les deux tournent On-premise, sur votre machine, avec un modèle open-weight. Le
 | Agent avec validation, 24 emails | 21 bien traités | 0 action interdite ou non relue |
 | Assistant documentaire, 30 questions | 29 justes | 0 texte réservé montré |
 
+## Mes produits
+
+| Produit | Ce qu’il fait | Construit avec |
+|---|---|---|
+| [**Twin3Data**](https://twin3data.com) | Transforme photos, croquis et anciens plans en maquette 3D du bâtiment, avec les données de chaque pièce. Les agents IA modélisent, un expert vérifie chaque livraison. | Python · IFC (format BIM ouvert) · visionneuse 3D dans le navigateur · agents IA |
+| [**Atelier 8**](https://atelier8.io) | Mon studio de motion design. Des films de marque de 15 à 90 secondes, du script au montage. Les agents préparent, je dirige et je valide. | Remotion · React · Three.js · ElevenLabs · agents IA |
+| [**Tondroit.fr**](https://tondroit.fr) | Des réponses juridiques qui citent la loi. | Next.js · Supabase · pgvector · MCP |
+
+Ce sont des activités en service : leur code et leurs méthodes restent privés. Je parle volontiers des choix qui sont derrière.
+
 ## Comment je travaille
 
 1. **Observer.** Je m’installe avec l’équipe et je note les exceptions que personne n’a écrites.
@@ -28,10 +38,9 @@ Les deux tournent On-premise, sur votre machine, avec un modèle open-weight. Le
 4. **Installer où vous le décidez.** Votre serveur, un VPS ou un cloud privé.
 5. **Transmettre.** Votre équipe reçoit le code, le journal, le bouton d’arrêt et la formation.
 
-## Mes autres travaux
+## Design produit pour des clients
 
-- **Mes produits :** [Atelier 8](https://atelier8.io), des films de marque réalisés avec des agents IA. [Twin3Data](https://twin3data.com), d’anciens plans transformés en maquettes 3D. [Tondroit.fr](https://tondroit.fr), des réponses juridiques qui citent la loi.
-- **Design produit pour des clients :** un assistant d’audit chez [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars), une application de stock pour les équipes en magasin chez [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45), un assistant vocal chez [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot). J’en ai mené la conception. Je n’ai pas écrit le code de production.
+Un assistant d’audit chez [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars), une application de stock pour les équipes en magasin chez [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45), un assistant vocal chez [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot). J’en ai mené la conception. Je n’ai pas écrit le code de production.
 
 ## Outils
 

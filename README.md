@@ -20,6 +20,16 @@ Both run on your own machine with an open-weight model. Both publish their test 
 | Approval agent, 24 emails | 21 handled right | 0 forbidden or unreviewed action |
 | Documents assistant, 30 questions | 29 right | 0 restricted text shown |
 
+## Products I run
+
+| Product | What it does | Built with |
+|---|---|---|
+| [**Twin3Data**](https://twin3data.com) | Turns photos, sketches and old floor plans into a 3D model of the building, with the data of each room. AI agents model, an expert checks every delivery. | Python · IFC (open BIM format) · 3D viewer in the browser · AI agents |
+| [**Atelier 8**](https://atelier8.io) | My motion design studio. Brand films from 15 to 90 seconds, from script to final cut. Agents prepare, I direct and approve. | Remotion · React · Three.js · ElevenLabs · AI agents |
+| [**Tondroit.fr**](https://tondroit.fr) | French legal answers that cite the law. | Next.js · Supabase · pgvector · MCP |
+
+These are live businesses, so their code and methods stay private. I am happy to talk about the choices behind them.
+
 ## How I work
 
 1. **Watch.** I sit with the team and note the exceptions nobody wrote down.
@@ -28,10 +38,9 @@ Both run on your own machine with an open-weight model. Both publish their test 
 4. **Install where you decide.** Your server, a VPS, or a private cloud.
 5. **Hand over.** Your team gets the code, the journal, the stop switch, and the training.
 
-## Other work
+## Product design for clients
 
-- **My own products:** [Atelier 8](https://atelier8.io), brand films made with AI agents. [Twin3Data](https://twin3data.com), old floor plans turned into 3D models. [Tondroit.fr](https://tondroit.fr), French legal answers that cite the law.
-- **Product design for clients:** an audit assistant at [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars), a stock app for store teams at [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45), a voice assistant at [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot). On these I led the design. I did not write the production code.
+An audit assistant at [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars), a stock app for store teams at [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45), a voice assistant at [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot). On these I led the design. I did not write the production code.
 
 ## Tools
 
