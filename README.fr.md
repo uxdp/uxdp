@@ -14,7 +14,7 @@
 | **En combien de temps** | Un premier agent en 1 à 2 semaines |
 | **Où tourne l’IA** | Sur vos serveurs (On-premise), un VPS ou un cloud privé, avec un modèle open-weight ou un LLM du marché |
 | **Comment on travaille** | Freelance, au forfait par défaut, en régie si besoin. Paris, Hong Kong ou à distance. Français, anglais, cantonais |
-| **Ce que je ne fais pas** | Coder à la main, administrer des serveurs, dépanner un système en production. Votre équipe technique ou votre hébergeur garde ce rôle et valide l’intégration |
+| **Ce que je ne fais pas** | Coder à la main, administrer des serveurs, dépanner un système en production. Avant le démarrage, on écrit qui prend le relais en cas de panne : votre équipe technique ou votre hébergeur. Sans relais, je reste sur un prototype ou un outil interne |
 | **Pour en parler** | [Réservez 30 minutes](https://www.uxdesignparis.fr/#contact) ou écrivez à e.loui@uxdesignparis.fr |
 
 ## Mon approche
@@ -57,8 +57,8 @@ Ensuite, je procède toujours dans cet ordre :
 2. **Règles et garde-fous.** Je les écris avec l’équipe, dans ses mots. C’est elle qui les confirme.
 3. **Tests et evals.** Je choisis les cas pièges. Une demande en double, un client qui triche, un document vide. Des agents écrivent et lancent les tests et les evals, je décide ce qu’ils doivent prouver.
 4. **Revue par un autre agent.** Le travail d’un agent est relu par un autre, avec un autre LLM quand il le faut. Sur la démo après-vente, un second modèle, dans une session neuve, a trouvé trois failles sérieuses alors que tous les tests passaient. [Lire l’audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md) (en anglais).
-5. **Contrôle métier.** Je juge le résultat comme quelqu’un qui connaît le travail. L’agent proposait des remboursements de 0 euro. Quelqu’un qui connaît le travail voit tout de suite que c’est faux. J’ai demandé à l’agent de code d’en chercher la cause dans les logs, puis nous avons rejoué tous les cas.
-6. **Adoption et relais.** Je forme l’équipe, puis je passe la main. Elle garde les règles, le journal et le bouton d’arrêt.
+5. **Contrôle métier.** L’agent de la démo proposait des remboursements de 0 euro. Quelqu’un qui connaît le travail voit tout de suite que c’est faux. J’ai demandé à l’agent de code d’en chercher la cause dans les logs, puis nous avons rejoué tous les cas.
+6. **Adoption et relais.** Je forme l’équipe, puis je passe la main. Elle garde les règles, le journal et le bouton d’arrêt. Son équipe technique valide l’intégration et garde le dépannage.
 
 ## La démo à regarder en premier
 
@@ -94,7 +94,7 @@ Ce que les agents utilisent, si votre DSI pose la question.
 | | |
 |---|---|
 | **Agents et documents** | LangGraph · LlamaIndex · Qdrant · LangSmith · MCP · Python |
-| **Modèles sur vos serveurs** | Ollama · vLLM · llama.cpp · TensorRT-LLM |
+| **Modèles sur vos serveurs** | Ollama · llama.cpp |
 | **Twin3Data** | Python · IfcOpenShell · IFC (format BIM ouvert) · visionneuse 3D dans le navigateur · PHP (espace client) |
 | **Atelier 8** | Wan 3.0 · Seedance 2.5 · Higgsfield (vidéo) · ElevenLabs (son) · Remotion · React · FFmpeg (montage) · Blender · Three.js (3D) |
 | **Tondroit.fr** | API Claude · API OpenAI (voix) · API Légifrance (PISTE) · API Judilibre · Next.js · Supabase · pgvector · MCP · Vercel · Stripe |

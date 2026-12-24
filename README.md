@@ -14,7 +14,7 @@
 | **How long it takes** | A first agent in 1 to 2 weeks |
 | **Where the AI runs** | On your servers (on-premise), a VPS or a private cloud, with an open-weight model or a commercial LLM |
 | **How we work** | Freelance, fixed price by default, day rate if needed. Paris, Hong Kong or remote. English, French, Cantonese |
-| **What I don't do** | Write code by hand, run servers, repair a system in production. Your technical team or hosting provider keeps that role and approves the integration |
+| **What I don't do** | Write code by hand, run servers, repair a system in production. Before we start, we write down who takes over when something breaks: your technical team or your hosting provider. Without that, I stay with a prototype or an internal tool |
 | **To talk about it** | [Book 30 minutes](https://www.uxdesignparis.fr/#contact) or write to e.loui@uxdesignparis.fr |
 
 ## My approach
@@ -57,8 +57,8 @@ Then I always go in this order:
 2. **Rules and guardrails.** I write them with the team, in their words. They are the ones who confirm them.
 3. **Tests and evals.** I choose the tricky cases. A request sent twice, a customer who cheats, an empty document. Agents write and run the tests and the evals, I decide what they must prove.
 4. **Review by another agent.** One agent's work is reviewed by another, with a different LLM when needed. On the after-sales demo, a second model in a new session found three serious flaws while every test was passing. [Read the audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md).
-5. **Business check.** I judge the result as someone who knows the work. The agent was proposing refunds of 0 euros. Anyone who knows the job sees at once that this is wrong. I asked the coding agent to find the cause in the logs, then we ran every case again.
-6. **Adoption and handover.** I train the team, then hand over. They keep the rules, the journal and the stop switch.
+5. **Business check.** The demo agent was proposing refunds of 0 euros. Anyone who knows the job sees at once that this is wrong. I asked the coding agent to find the cause in the logs, then we ran every case again.
+6. **Adoption and handover.** I train the team, then hand over. They keep the rules, the journal and the stop switch. Their technical team approves the integration and handles repairs.
 
 ## The demo to look at first
 
@@ -94,7 +94,7 @@ What the agents use, if your IT department asks.
 | | |
 |---|---|
 | **Agents and documents** | LangGraph · LlamaIndex · Qdrant · LangSmith · MCP · Python |
-| **Models on your servers** | Ollama · vLLM · llama.cpp · TensorRT-LLM |
+| **Models on your servers** | Ollama · llama.cpp |
 | **Twin3Data** | Python · IfcOpenShell · IFC (open BIM format) · 3D viewer in the browser · PHP (client area) |
 | **Atelier 8** | Wan 3.0 · Seedance 2.5 · Higgsfield (video) · ElevenLabs (sound) · Remotion · React · FFmpeg (editing) · Blender · Three.js (3D) |
 | **Tondroit.fr** | Claude API · OpenAI API (voice) · Légifrance API (PISTE) · Judilibre API · Next.js · Supabase · pgvector · MCP · Vercel · Stripe |
