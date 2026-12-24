@@ -4,6 +4,21 @@
 
 **Forward Deployed Engineer IA (FDE IA) · Orchestrateur d’agents & Deployment Strategist**
 
+## En bref, si vous cherchez un FDE
+
+| | |
+|---|---|
+| **Ce que je fais** | Je m’installe avec vos équipes, je comprends leur travail et j’y mets en service des agents IA qu’elles utilisent vraiment |
+| **Pour quels métiers** | Ops, Finance, Support, Juridique |
+| **Ce que vous recevez** | Un agent métier, un prototype (PoC) ou un outil interne, avec ses règles, ses tests, son journal, son bouton d’arrêt et la formation de l’équipe |
+| **En combien de temps** | Un premier agent en 1 à 2 semaines |
+| **Où tourne l’IA** | Sur vos serveurs (On-premise), un VPS ou un cloud privé, avec un modèle open-weight ou un LLM du marché |
+| **Comment on travaille** | Freelance, au forfait par défaut, en régie si besoin. Paris, Hong Kong ou à distance. Français, anglais, cantonais |
+| **Ce que je ne fais pas** | Coder à la main, administrer des serveurs, dépanner un système en production. Votre équipe technique ou votre hébergeur garde ce rôle et valide l’intégration |
+| **Pour en parler** | [Réservez 30 minutes](https://www.uxdesignparis.fr/#contact) ou écrivez à e.loui@uxdesignparis.fr |
+
+## Mon approche
+
 Je passe d’abord du temps avec les personnes qui font le travail. Je regarde ce qu’elles font vraiment, les exceptions que personne n’a écrites, et le moment où elles hésitent. Ensuite je confie ce travail à des agents IA, avec un cadre clair, comme je le ferais avec une nouvelle personne dans l’équipe.
 
 **Mon métier, c’est de comprendre le vôtre et de savoir faire travailler des agents.** J’ai passé 15 ans dans le design produit à observer des auditeurs, des équipes de magasin, des conseillers et des experts-comptables.
@@ -32,26 +47,18 @@ Un agent reçoit de moi l’équivalent d’une fiche de poste. Voici celle de l
 | Quel travail lui confier en premier ? | Les remboursements et les changements d’adresse : fréquents, avec des règles claires |
 | Que peut-il lire ? | Les commandes. Rien d’autre |
 | Que décide-t-il seul ? | Les réponses simples, sans argent en jeu |
-| Qui valide ? | Une personne, pour chaque remboursement et chaque changement d’adresse |
+| Qui valide (Human-in-the-Loop) ? | Une personne, pour chaque remboursement et chaque changement d’adresse |
 | Et s’il a un doute ? | Il transmet l’email et dit pourquoi. Une erreur coûte plus cher qu’une attente |
 | Comment l’arrêter ? | Un bouton, dans les mains de l’équipe |
 
 Ensuite, je procède toujours dans cet ordre :
 
-1. **J’observe le travail** et je découpe la demande : ce qui entre, ce qui se décide, ce qui ne doit jamais arriver.
-2. **J’écris les règles avec l’équipe**, dans ses mots. C’est elle qui les confirme.
-3. **Je choisis les cas pièges.** Une demande en double, un client qui triche, un document vide. Des agents écrivent et lancent les tests et les evals, je décide ce qu’ils doivent prouver.
-4. **Je fais relire le travail d’un agent par un autre**, avec un autre LLM quand il le faut. Sur la démo après-vente, un second modèle, dans une session neuve, a trouvé trois failles sérieuses alors que tous les tests passaient. [Lire l’audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md) (en anglais).
-5. **Je juge le résultat avec l’œil du métier.** L’agent proposait des remboursements de 0 euro. Quelqu’un qui connaît le travail voit tout de suite que c’est faux. J’ai demandé à l’agent de code d’en chercher la cause dans les logs, puis nous avons rejoué tous les cas.
-6. **Je forme l’équipe et je passe le relais.** Elle garde les règles, le journal et le bouton d’arrêt.
-
-## Les missions que je prends
-
-- **Des agents métier** pour les équipes Ops, Finance, Support et Juridique.
-- **Des prototypes fonctionnels (PoC)**, à tester avec les vraies personnes en quelques jours.
-- **Des outils internes** que les équipes ont envie d’ouvrir.
-
-**Ce que je ne fais pas :** coder à la main, administrer des serveurs ou dépanner un système en production. Cela revient à votre équipe technique ou à votre hébergeur. Avant tout usage critique, elle relit le travail et valide l’intégration.
+1. **Discovery sur le terrain.** J’observe le travail et je découpe la demande : ce qui entre, ce qui se décide, ce qui ne doit jamais arriver.
+2. **Règles et garde-fous.** Je les écris avec l’équipe, dans ses mots. C’est elle qui les confirme.
+3. **Tests et evals.** Je choisis les cas pièges. Une demande en double, un client qui triche, un document vide. Des agents écrivent et lancent les tests et les evals, je décide ce qu’ils doivent prouver.
+4. **Revue par un autre agent.** Le travail d’un agent est relu par un autre, avec un autre LLM quand il le faut. Sur la démo après-vente, un second modèle, dans une session neuve, a trouvé trois failles sérieuses alors que tous les tests passaient. [Lire l’audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md) (en anglais).
+5. **Contrôle métier.** Je juge le résultat comme quelqu’un qui connaît le travail. L’agent proposait des remboursements de 0 euro. Quelqu’un qui connaît le travail voit tout de suite que c’est faux. J’ai demandé à l’agent de code d’en chercher la cause dans les logs, puis nous avons rejoué tous les cas.
+6. **Adoption et relais.** Je forme l’équipe, puis je passe la main. Elle garde les règles, le journal et le bouton d’arrêt.
 
 ## La démo à regarder en premier
 

@@ -4,6 +4,21 @@
 
 **AI Forward Deployed Engineer · Agent orchestrator & Deployment Strategist**
 
+## In short, if you are looking for an FDE
+
+| | |
+|---|---|
+| **What I do** | I embed with your teams, learn their work, and put AI agents into it that they really use |
+| **For which teams** | Ops, Finance, Support, Legal |
+| **What you get** | A business agent, a prototype (PoC) or an internal tool, with its rules, tests, journal, stop switch and training for the team |
+| **How long it takes** | A first agent in 1 to 2 weeks |
+| **Where the AI runs** | On your servers (on-premise), a VPS or a private cloud, with an open-weight model or a commercial LLM |
+| **How we work** | Freelance, fixed price by default, day rate if needed. Paris, Hong Kong or remote. English, French, Cantonese |
+| **What I don't do** | Write code by hand, run servers, repair a system in production. Your technical team or hosting provider keeps that role and approves the integration |
+| **To talk about it** | [Book 30 minutes](https://www.uxdesignparis.fr/#contact) or write to e.loui@uxdesignparis.fr |
+
+## My approach
+
 I start by spending time with the people who do the work. I watch what they really do, the exceptions nobody wrote down, and the moments when they hesitate. Then I hand that work to AI agents, with a clear frame, the way I would with a new person on the team.
 
 **My job is to understand yours, and to know how to put agents to work.** I spent 15 years in product design watching auditors, store teams, call center staff and accountants.
@@ -32,26 +47,18 @@ I give an agent the equivalent of a job description. This is the one for the aft
 | Which work comes first? | Refunds and address changes: frequent, with clear rules |
 | What can it read? | Orders. Nothing else |
 | What does it decide alone? | Simple answers, with no money involved |
-| Who approves? | A person, for every refund and every address change |
+| Who approves (human-in-the-loop)? | A person, for every refund and every address change |
 | What if it is unsure? | It hands the email over and says why. A mistake costs more than a delay |
 | How do you stop it? | One switch, in the team's hands |
 
 Then I always go in this order:
 
-1. **I watch the work** and cut the request into parts: what comes in, what gets decided, what must never happen.
-2. **I write the rules with the team**, in their words. They are the ones who confirm them.
-3. **I choose the tricky cases.** A request sent twice, a customer who cheats, an empty document. Agents write and run the tests and the evals, I decide what they must prove.
-4. **I have one agent's work reviewed by another**, with a different LLM when needed. On the after-sales demo, a second model in a new session found three serious flaws while every test was passing. [Read the audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md).
-5. **I judge the result as someone who knows the work.** The agent was proposing refunds of 0 euros. Anyone who knows the job sees at once that this is wrong. I asked the coding agent to find the cause in the logs, then we ran every case again.
-6. **I train the team and hand over.** They keep the rules, the journal and the stop switch.
-
-## What I take on
-
-- **Business agents** for Ops, Finance, Support and Legal teams.
-- **Working prototypes (PoC)**, to test with the real people within days.
-- **Internal tools** that teams want to open.
-
-**What I don't do:** write code by hand, run servers, or repair a system in production. That belongs to your technical team or your hosting provider. Before any critical use, they review the work and approve the integration.
+1. **Discovery in the field.** I watch the work and cut the request into parts: what comes in, what gets decided, what must never happen.
+2. **Rules and guardrails.** I write them with the team, in their words. They are the ones who confirm them.
+3. **Tests and evals.** I choose the tricky cases. A request sent twice, a customer who cheats, an empty document. Agents write and run the tests and the evals, I decide what they must prove.
+4. **Review by another agent.** One agent's work is reviewed by another, with a different LLM when needed. On the after-sales demo, a second model in a new session found three serious flaws while every test was passing. [Read the audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md).
+5. **Business check.** I judge the result as someone who knows the work. The agent was proposing refunds of 0 euros. Anyone who knows the job sees at once that this is wrong. I asked the coding agent to find the cause in the logs, then we ran every case again.
+6. **Adoption and handover.** I train the team, then hand over. They keep the rules, the journal and the stop switch.
 
 ## The demo to look at first
 
