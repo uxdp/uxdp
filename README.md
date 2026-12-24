@@ -61,4 +61,4 @@ Python · LangGraph · LlamaIndex · Qdrant · LangSmith · MCP · llama.cpp · 
 
 ## Contact
 
-Got a task to hand to an agent? [Book 45 minutes](https://www.uxdesignparis.fr/#contact), or write to e.loui@uxdesignparis.fr. English, French, Cantonese.
+Got a task to hand to an agent? [Book 30 minutes](https://www.uxdesignparis.fr/#contact), or write to e.loui@uxdesignparis.fr. English, French, Cantonese.

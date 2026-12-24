@@ -61,4 +61,4 @@ Python · LangGraph · LlamaIndex · Qdrant · LangSmith · MCP · llama.cpp · 
 
 ## Contact
 
-Une tâche à confier à un agent ? [Réservez 45 minutes](https://www.uxdesignparis.fr/#contact) ou écrivez à e.loui@uxdesignparis.fr. Français, anglais, cantonais.
+Une tâche à confier à un agent ? [Réservez 30 minutes](https://www.uxdesignparis.fr/#contact) ou écrivez à e.loui@uxdesignparis.fr. Français, anglais, cantonais.
