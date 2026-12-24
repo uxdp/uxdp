@@ -64,6 +64,8 @@ Then I always go in this order:
 
 An agent does the work on a remote machine. I follow it from my phone, check, and approve. My laptop can stay closed. This is what I offer teams, and I use it myself to run my website. [See how it works, with a real example](remote-agent-workflow.md).
 
+Agents also do the production work of product design: sorting field recordings, comparing products, building screens from a design system, preparing the slides. I check that the result fits the job. [From field interviews to a prototype](field-to-prototype.md).
+
 ## The demo to look at first
 
 ### [human-approval-agent](https://github.com/uxdp/human-approval-agent): give after-sales to an agent, without giving it the till

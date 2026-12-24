@@ -64,6 +64,8 @@ Ensuite, je procède toujours dans cet ordre :
 
 Un agent fait le travail sur une machine distante. Je le suis depuis mon téléphone, je contrôle et je valide. Mon ordinateur portable peut rester fermé. C’est ce que je propose aux équipes, et je m’en sers moi-même pour tenir mon site. [Voir comment ça marche, avec un exemple réel](remote-agent-workflow.fr.md).
 
+Des agents font aussi la production du product design : trier les enregistrements du terrain, comparer les produits, monter les écrans avec un design system, préparer les slides. Je vérifie que le résultat répond au métier. [Du terrain au prototype](field-to-prototype.fr.md).
+
 ## La démo à regarder en premier
 
 ### [human-approval-agent](https://github.com/uxdp/human-approval-agent) : confier le service après-vente à un agent, sans lui donner la caisse
