@@ -1,8 +1,20 @@
-<img src="assets/hero.svg" width="100%" alt="Pascal EK Loui, Forward Deployed Engineer. I install AI agents inside companies: on their servers, in their process, with a person in charge.">
+<img src="assets/hero.svg" width="100%" alt="Pascal EK Loui, AI Forward Deployed Engineer. I install AI agents inside companies: on their servers, in their process, with a person in charge.">
 
 **Paris · Hong Kong · Freelance** · [Website](https://www.uxdesignparis.fr/freelance-forward-deployed-engineer) · [Résumé](https://www.uxdesignparis.fr/pascal-ekloui-cv-final-en) · [LinkedIn](https://www.linkedin.com/in/eakloui/) · [En français](README.fr.md)
 
+**AI Forward Deployed Engineer · Agent orchestrator & Deployment Strategist**
+
 I sit with the people who do the work, write down what they really do, then install an agent that follows it. I spent 15 years in product design before this, which is why I start from the process and not from the model.
+
+I don't write code by hand. Claude Code and Codex write it. I decide what to build, choose the architecture, test it, have it audited, and get people to use it. **I am an AI solution architect who speaks the language of the business, not an infrastructure engineer.**
+
+## What I take on
+
+- **Business agents and automations** for Ops, Finance, Support and Legal teams.
+- **Working prototypes (PoC) and AI products**, with a first version you can test within days.
+- **Internal tools** that people adopt without friction.
+
+Heavy infrastructure, data platforms and database tuning are not my job. Your technical team or your hosting provider does that better than I would.
 
 ## Two projects you can run
 
@@ -13,7 +25,7 @@ They use invented companies and invented data. My clients' code stays with my cl
 | [**human-approval-agent**](https://github.com/uxdp/human-approval-agent) | An agent that can refund a customer must not do it alone. | The [workflow](https://github.com/uxdp/human-approval-agent/blob/main/src/approval_agent/graph.py): it stops, waits for a person, survives a restart, and cannot refund twice. The shop is connected over MCP. |
 | [**agentic-rag-access-control**](https://github.com/uxdp/agentic-rag-access-control) | An assistant on internal documents must not show salaries to everyone. | The [search filter](https://github.com/uxdp/agentic-rag-access-control/blob/main/src/access_rag/search.py): what you may not read never reaches the model. Roles come from a signed login token. Every quote is checked by code. |
 
-Both run on your own machine with an open-weight model. Both publish their test results, mistakes included.
+Both run on your own machine with an open-weight model. Both explain their architecture in five plain steps, say what happens when something breaks, and publish their test results, mistakes included.
 
 | On cases they had never seen, with a 4B local model | Result | What must stay at zero |
 |---|---|---|
@@ -32,11 +44,12 @@ These are live businesses, so their code and methods stay private. I am happy to
 
 ## How I work
 
-1. **Watch.** I sit with the team and note the exceptions nobody wrote down.
-2. **Choose one task.** We agree on what the agent may do, what it may never do, and how we will know it works.
-3. **Test on real cases.** The agent runs on past files with known answers before it touches anything.
-4. **Install where you decide.** Your server, a VPS, or a private cloud.
-5. **Hand over.** Your team gets the code, the journal, the stop switch, and the training.
+1. **I cut the need into steps.** A vague request becomes a short list: what comes in, what the agent decides, what it may never do, and how we will know it works. I sit with the team to find the exceptions nobody wrote down.
+2. **I write the edge cases before I trust the code.** An empty file, a damaged one, an API that does not answer, someone asking twice, someone trying to cheat. The coding agent writes the tests and runs them. I choose what they must prove. [See them](https://github.com/uxdp/human-approval-agent/blob/main/tests/test_edge_cases.py).
+3. **I have the code audited by another AI.** A different model, in a new session, told to be a strict security engineer: flaws, exposed keys, infinite loops. On the approval agent it found three serious flaws while every test was passing. [Read the audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md).
+4. **I read the logs until I find the cause.** My first version proposed refunds of 0 euros. The rule blocked them, but the cause was elsewhere: the local server never showed the model what each field meant. I fixed that, not the symptom.
+5. **I protect keys and data.** No key in the code. The model runs where you decide: your server, a VPS, or a private cloud. What someone may not read never reaches the model.
+6. **I hand over.** Your team gets the code, the tests, the journal, the stop switch and the training. For critical volumes, your developers review the work and approve the final integration.
 
 ## Product design for clients
 
