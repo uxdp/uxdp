@@ -64,7 +64,7 @@ Then I always go in this order:
 
 An agent does the work on a remote machine. I follow it from my phone, check, and approve. My laptop can stay closed. This is what I offer teams, and I use it myself to run my website. [See how it works, with a real example](remote-agent-workflow.md).
 
-Agents also do the production work of product design: sorting field recordings, comparing products, building screens from a design system, preparing the slides. I check that the result fits the job. [From field interviews to a prototype](field-to-prototype.md).
+Agents also do the production work of product design: sorting field recordings, comparing products, building screens from a design system, preparing the slides. I check that the result fits the job. [From field interviews to a prototype](field-to-prototype.md). A project manager or a developer can also get an agent of their own, to build screens in Figma with the company’s components, with a person approving each one. [From a job description to an agent](job-description-to-agent.md).
 
 ## The demo to look at first
 
