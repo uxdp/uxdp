@@ -36,9 +36,15 @@ Both run on your own machine with an open-weight model. Both explain their archi
 
 | Product | What it does | Built with |
 |---|---|---|
-| [**Twin3Data**](https://twin3data.com) | Turns photos, sketches and old floor plans into a 3D model of the building, with the data of each room. AI agents model, an expert checks every delivery. | Python · IFC (open BIM format) · 3D viewer in the browser · AI agents |
-| [**Atelier 8**](https://atelier8.io) | My motion design studio. Brand films from 15 to 90 seconds, from script to final cut. Agents prepare, I direct and approve. | Remotion · React · Three.js · ElevenLabs · AI agents |
-| [**Tondroit.fr**](https://tondroit.fr) | French legal answers that cite the law. | Next.js · Supabase · pgvector · MCP |
+| [**Twin3Data**](https://twin3data.com) | Turns photos, sketches and old floor plans into a 3D model of the building, with the data of each room. AI agents model, an expert checks every delivery. | Python · IfcOpenShell · IFC (open BIM format) · 3D viewer in the browser · AI agents |
+| [**Atelier 8**](https://atelier8.io) | My motion design studio. Brand films from 15 to 90 seconds, from script to final cut. Agents prepare, I direct and approve. | **AI video:** Wan 3.0 · Seedance 2.5 · Higgsfield<br>**Sound:** ElevenLabs<br>**Editing:** Remotion · React · FFmpeg<br>**3D:** Blender · Three.js |
+| [**Tondroit.fr**](https://tondroit.fr) | French legal answers that cite the law. You can dictate the question. | **AI:** Claude API · OpenAI API (voice)<br>**Official sources:** Légifrance API (PISTE) · Judilibre API<br>**App:** Next.js · Supabase · pgvector · MCP · Vercel · Stripe |
+
+**The path each one follows, in one line:**
+
+- **Twin3Data:** plans and photos → agents build the model → an expert checks it → the IFC model and its data open in the client area.
+- **Atelier 8:** script → voice and music → AI-generated shots or 3D scenes → editing → I check it before it goes out.
+- **Tondroit.fr:** a typed or dictated question → the agent for that area of law → statutes and court decisions → an answer with its sources.
 
 These are live businesses, so their code and methods stay private. I am happy to talk about the choices behind them.
 

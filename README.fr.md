@@ -36,9 +36,15 @@ Les deux tournent On-premise, sur votre machine, avec un modèle open-weight. Le
 
 | Produit | Ce qu’il fait | Construit avec |
 |---|---|---|
-| [**Twin3Data**](https://twin3data.com) | Transforme photos, croquis et anciens plans en maquette 3D du bâtiment, avec les données de chaque pièce. Les agents IA modélisent, un expert vérifie chaque livraison. | Python · IFC (format BIM ouvert) · visionneuse 3D dans le navigateur · agents IA |
-| [**Atelier 8**](https://atelier8.io) | Mon studio de motion design. Des films de marque de 15 à 90 secondes, du script au montage. Les agents préparent, je dirige et je valide. | Remotion · React · Three.js · ElevenLabs · agents IA |
-| [**Tondroit.fr**](https://tondroit.fr) | Des réponses juridiques qui citent la loi. | Next.js · Supabase · pgvector · MCP |
+| [**Twin3Data**](https://twin3data.com) | Transforme photos, croquis et anciens plans en maquette 3D du bâtiment, avec les données de chaque pièce. Les agents IA modélisent, un expert vérifie chaque livraison. | Python · IfcOpenShell · IFC (format BIM ouvert) · visionneuse 3D dans le navigateur · agents IA |
+| [**Atelier 8**](https://atelier8.io) | Mon studio de motion design. Des films de marque de 15 à 90 secondes, du script au montage. Les agents préparent, je dirige et je valide. | **Vidéo IA :** Wan 3.0 · Seedance 2.5 · Higgsfield<br>**Son :** ElevenLabs<br>**Montage :** Remotion · React · FFmpeg<br>**3D :** Blender · Three.js |
+| [**Tondroit.fr**](https://tondroit.fr) | Des réponses juridiques qui citent la loi. La question peut être dictée. | **IA :** API Claude · API OpenAI (voix)<br>**Sources officielles :** API Légifrance (PISTE) · API Judilibre<br>**Application :** Next.js · Supabase · pgvector · MCP · Vercel · Stripe |
+
+**Le chemin suivi, en une ligne chacun :**
+
+- **Twin3Data :** plans et photos → les agents modélisent → un expert vérifie → la maquette IFC et ses données s’ouvrent dans l’espace client.
+- **Atelier 8 :** script → voix et musique → plans générés par IA ou scènes 3D → montage → je contrôle avant l’envoi.
+- **Tondroit.fr :** question écrite ou dictée → l’agent du bon domaine de droit → textes de loi et décisions de justice → réponse avec ses sources.
 
 Ce sont des activités en service : leur code et leurs méthodes restent privés. Je parle volontiers des choix qui sont derrière.
 
