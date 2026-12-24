@@ -60,6 +60,10 @@ Ensuite, je procède toujours dans cet ordre :
 5. **Contrôle métier.** L’agent de la démo proposait des remboursements de 0 euro. Quelqu’un qui connaît le travail voit tout de suite que c’est faux. J’ai demandé à l’agent de code d’en chercher la cause dans les logs, puis nous avons rejoué tous les cas.
 6. **Adoption et relais.** Je forme l’équipe, puis je passe la main. Elle garde les règles, le journal et le bouton d’arrêt. Son équipe technique valide l’intégration et garde le dépannage.
 
+## Ma façon de travailler, tous les jours
+
+Un agent fait le travail sur une machine distante. Je le suis depuis mon téléphone, je contrôle et je valide. Mon ordinateur portable peut rester fermé. C’est ce que je propose aux équipes, et je m’en sers moi-même pour tenir mon site. [Voir comment ça marche, avec un exemple réel](remote-agent-workflow.fr.md).
+
 ## La démo à regarder en premier
 
 ### [human-approval-agent](https://github.com/uxdp/human-approval-agent) : confier le service après-vente à un agent, sans lui donner la caisse

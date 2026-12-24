@@ -60,6 +60,10 @@ Then I always go in this order:
 5. **Business check.** The demo agent was proposing refunds of 0 euros. Anyone who knows the job sees at once that this is wrong. I asked the coding agent to find the cause in the logs, then we ran every case again.
 6. **Adoption and handover.** I train the team, then hand over. They keep the rules, the journal and the stop switch. Their technical team approves the integration and handles repairs.
 
+## How I work every day
+
+An agent does the work on a remote machine. I follow it from my phone, check, and approve. My laptop can stay closed. This is what I offer teams, and I use it myself to run my website. [See how it works, with a real example](remote-agent-workflow.md).
+
 ## The demo to look at first
 
 ### [human-approval-agent](https://github.com/uxdp/human-approval-agent): give after-sales to an agent, without giving it the till
