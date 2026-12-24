@@ -6,7 +6,7 @@ A project manager needs a screen for Thursday. A developer needs a form that loo
 
 I can set up an agent for that. They describe what they need, and the agent builds the screen in Figma with the components your company already uses.
 
-**The rules come from someone who did this job for 15 years. The decision stays with a person.**
+**The rules come from someone who did this job for 15 years. The agent makes the screens. The judgement stays with the UX designer.**
 
 This is an offer and a method, not a client case.
 
@@ -25,7 +25,7 @@ A job description mixes tasks with judgement. I read it line by line with the te
 | Meet users and understand their work | **Person** | You have to be there |
 | Decide what to build, and what to drop | **Person** | Someone must answer for it |
 
-The same sorting works for other jobs. Only the lines change.
+The same sorting works for other jobs. Only the lines change. [Here is the list for seven common jobs](tasks-agents-can-take.md).
 
 ## How a project manager or a developer uses it
 
@@ -49,7 +49,7 @@ The same sorting works for other jobs. Only the lines change.
 - The journey is sensitive: payment, health, or a decision about a person.
 - Users are lost and nobody knows why.
 
-If you have a designer, the agent takes the repetitive screens off their desk, and they set its rules. If you have none, I set the first rules with you, and I tell you when to call one.
+If you have a designer, the agent takes the repetitive screens off their desk, and they set its rules. If you have none, I bring that judgement at the start: I set the first rules with you, and I tell you when to call a designer.
 
 ## What you need before we start
 

@@ -6,7 +6,7 @@ Un chef de projet a besoin d’un écran pour jeudi. Un développeur a besoin d�
 
 Je peux mettre en place un agent pour ça. Ils décrivent leur besoin, et l’agent monte l’écran dans Figma avec les composants que l’entreprise utilise déjà.
 
-**Les règles viennent de quelqu’un qui a fait ce métier pendant 15 ans. La décision reste à une personne.**
+**Les règles viennent de quelqu’un qui a fait ce métier pendant 15 ans. L’agent fait les écrans. Le jugement reste à l’UX.**
 
 C’est une offre et une méthode, pas un cas client.
 
@@ -25,7 +25,7 @@ Une fiche de poste mélange des tâches et du jugement. Je la lis ligne par lign
 | Rencontrer les utilisateurs et comprendre leur travail | **Personne** | Il faut être sur place |
 | Décider quoi construire et quoi abandonner | **Personne** | Quelqu’un doit en répondre |
 
-Le même tri marche pour d’autres métiers. Seules les lignes changent.
+Le même tri marche pour d’autres métiers. Seules les lignes changent. [Voici la liste pour sept métiers courants](tasks-agents-can-take.fr.md).
 
 ## Comment un chef de projet ou un développeur s’en sert
 
@@ -49,7 +49,7 @@ Le même tri marche pour d’autres métiers. Seules les lignes changent.
 - Le parcours est sensible : paiement, santé, ou décision sur une personne.
 - Les utilisateurs sont perdus et personne ne sait pourquoi.
 
-Si vous avez un designer, l’agent le décharge des écrans répétitifs, et c’est lui qui fixe les règles. Si vous n’en avez pas, je pose les premières règles avec vous, et je vous dis quand en appeler un.
+Si vous avez un designer, l’agent le décharge des écrans répétitifs, et c’est lui qui fixe les règles. Si vous n’en avez pas, j’apporte ce jugement au départ : je pose les premières règles avec vous, et je vous dis quand appeler un designer.
 
 ## Ce qu’il faut avant de commencer
 
