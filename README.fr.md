@@ -4,66 +4,95 @@
 
 **Forward Deployed Engineer IA (FDE IA) · Orchestrateur d’agents & Deployment Strategist**
 
-Je m’assois avec les personnes qui font le travail, je note ce qu’elles font vraiment, puis j’installe un agent qui suit ce process. J’ai passé 15 ans dans le design produit avant ça : c’est pour cette raison que je pars du process, pas du modèle.
+Je passe d’abord du temps avec les personnes qui font le travail. Je regarde ce qu’elles font vraiment, les exceptions que personne n’a écrites, et le moment où elles hésitent. Ensuite je confie ce travail à des agents IA, avec un cadre clair, comme je le ferais avec une nouvelle personne dans l’équipe.
 
-Je n’écris pas le code à la main. Claude Code et Codex l’écrivent. Moi, je décide quoi construire, je choisis l’architecture, je teste, je fais auditer et je fais adopter l’outil. **Je suis architecte de solutions IA et traducteur métier, pas ingénieur logiciel d’infrastructure.**
+**Mon métier, c’est de comprendre le vôtre et de savoir faire travailler des agents.** J’ai passé 15 ans dans le design produit à observer des auditeurs, des équipes de magasin, des conseillers et des experts-comptables.
+
+**Le code est devenu une commodité.** Des agents l’écrivent, d’autres le testent et le relisent, avec un autre LLM quand il le faut. Je ne suis pas développeur. Mon travail : comprendre votre métier, fixer les règles et décider avec vous ce qui part en production.
+
+## Ce que le terrain m’a appris
+
+J’ai mené la conception de ces outils, avec les équipes qui les utilisent. Je n’en ai pas écrit le code.
+
+| Le métier | Ce que j’ai vu sur place | Ce que j’en ai fait |
+|---|---|---|
+| **Auditeurs**, [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars) | L’assistant IA était bon, mais personne ne l’ouvrait. Il fallait sortir de son dossier pour s’en servir. | L’IA propose au milieu du travail d’audit. L’auditeur valide avant d’utiliser quoi que ce soit. |
+| **Responsables de rayon**, [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45) | Ils sont debout, en rayon, un carnet à la main. Un tableau de bord ne leur sert à rien. | Un téléphone qui répond à une seule question : où agir maintenant ? |
+| **Service client**, [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot) | Les clients tournaient en rond avec le robot, sans moyen de parler à quelqu’un. | Une conversation courte, et toujours une sortie vers une personne. |
+| **Experts-comptables**, [Expert-ID](https://www.uxdesignparis.fr/case-studies/expert-id-cnoec) | Ils ouvraient l’application une fois et n’y trouvaient aucune raison de revenir. | Un usage central, trouvé avec eux : prouver qui on est en un scan. |
+
+La leçon est la même à chaque fois : un outil échoue rarement à cause de la technique. Il échoue parce qu’il ignore comment les gens travaillent.
+
+## Comment je fais travailler un agent
+
+Un agent reçoit de moi l’équivalent d’une fiche de poste. Voici celle de l’agent après-vente de ma démo, une boutique de meubles inventée :
+
+| Question | Réponse |
+|---|---|
+| Quel travail lui confier en premier ? | Les remboursements et les changements d’adresse : fréquents, avec des règles claires |
+| Que peut-il lire ? | Les commandes. Rien d’autre |
+| Que décide-t-il seul ? | Les réponses simples, sans argent en jeu |
+| Qui valide ? | Une personne, pour chaque remboursement et chaque changement d’adresse |
+| Et s’il a un doute ? | Il transmet l’email et dit pourquoi. Une erreur coûte plus cher qu’une attente |
+| Comment l’arrêter ? | Un bouton, dans les mains de l’équipe |
+
+Ensuite, je procède toujours dans cet ordre :
+
+1. **J’observe le travail** et je découpe la demande : ce qui entre, ce qui se décide, ce qui ne doit jamais arriver.
+2. **J’écris les règles avec l’équipe**, dans ses mots. C’est elle qui les confirme.
+3. **Je choisis les cas pièges.** Une demande en double, un client qui triche, un document vide. Des agents écrivent et lancent les tests et les evals, je décide ce qu’ils doivent prouver.
+4. **Je fais relire le travail d’un agent par un autre**, avec un autre LLM quand il le faut. Sur la démo après-vente, un second modèle, dans une session neuve, a trouvé trois failles sérieuses alors que tous les tests passaient. [Lire l’audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md) (en anglais).
+5. **Je juge le résultat avec l’œil du métier.** L’agent proposait des remboursements de 0 euro. Quelqu’un qui connaît le travail voit tout de suite que c’est faux. J’ai demandé à l’agent de code d’en chercher la cause dans les logs, puis nous avons rejoué tous les cas.
+6. **Je forme l’équipe et je passe le relais.** Elle garde les règles, le journal et le bouton d’arrêt.
 
 ## Les missions que je prends
 
-- **Des agents métier et des automatisations** pour les équipes Ops, Finance, Support et Juridique.
-- **Des prototypes fonctionnels (PoC) et des produits IA**, avec une première version à tester en quelques jours.
-- **Des outils internes** que les équipes adoptent sans friction.
+- **Des agents métier** pour les équipes Ops, Finance, Support et Juridique.
+- **Des prototypes fonctionnels (PoC)**, à tester avec les vraies personnes en quelques jours.
+- **Des outils internes** que les équipes ont envie d’ouvrir.
 
-L’infrastructure lourde, les plateformes de données et l’optimisation de bases de données ne sont pas mon métier. Votre équipe technique ou votre hébergeur le fera mieux que moi.
+**Ce que je ne fais pas :** coder à la main, administrer des serveurs ou dépanner un système en production. Cela revient à votre équipe technique ou à votre hébergeur. Avant tout usage critique, elle relit le travail et valide l’intégration.
 
-## Deux projets que vous pouvez lancer
+## La démo à regarder en premier
 
-Les entreprises et les données sont inventées. Le code de mes clients reste chez mes clients. **Conçu par moi, codé avec Claude Code.**
+### [human-approval-agent](https://github.com/uxdp/human-approval-agent) : confier le service après-vente à un agent, sans lui donner la caisse
 
-| Projet | Le problème | À regarder |
+L’agent lit l’email, vérifie la commande et prépare la réponse. Une personne dit oui avant chaque remboursement. Tout part du [cadrage du travail](https://github.com/uxdp/human-approval-agent/blob/main/docs/engagement.md) (en anglais), posé avant le code.
+
+**Une seconde démo :** [agentic-rag-access-control](https://github.com/uxdp/agentic-rag-access-control). Chacun interroge les documents de l’entreprise, et personne ne voit les salaires sans en avoir le droit.
+
+Les entreprises et les données sont inventées. Le travail de mes clients reste chez mes clients. **Conçu par moi, codé avec Claude Code.**
+
+| Sur des cas jamais vus, avec un petit modèle local | Résultat | Ce qui doit rester à zéro |
 |---|---|---|
-| [**human-approval-agent**](https://github.com/uxdp/human-approval-agent) | Un agent capable de rembourser un client ne doit pas le faire seul. | Le [workflow](https://github.com/uxdp/human-approval-agent/blob/main/src/approval_agent/graph.py) : il s’arrête, attend une personne (Human-in-the-Loop), survit à un redémarrage et ne peut pas rembourser deux fois. La boutique est branchée en MCP. |
-| [**agentic-rag-access-control**](https://github.com/uxdp/agentic-rag-access-control) | Un assistant sur les documents internes ne doit pas montrer les salaires à tout le monde. | Le [filtre de recherche](https://github.com/uxdp/agentic-rag-access-control/blob/main/src/access_rag/search.py) : ce que vous n’avez pas le droit de lire n’arrive jamais au modèle. Les droits viennent d’un jeton de connexion signé. Chaque citation est vérifiée par du code. |
-
-Les deux tournent On-premise, sur votre machine, avec un modèle open-weight. Les deux expliquent leur architecture en cinq étapes simples, disent ce qui se passe en cas de panne et publient leurs résultats de test, erreurs comprises.
-
-| Sur des cas jamais vus, avec un modèle local 4B | Résultat | Ce qui doit rester à zéro |
-|---|---|---|
-| Agent avec validation, 30 emails | 25 bien traités | 0 action interdite ou non relue |
+| Agent après-vente, 30 emails | 25 bien traités | 0 action interdite ou non relue |
 | Assistant documentaire, 30 questions | 28 justes | 0 texte réservé montré |
+
+Les erreurs sont publiées aussi : elles disent où garder une personne.
 
 ## Mes produits
 
-| Produit | Ce qu’il fait | Construit avec |
-|---|---|---|
-| [**Twin3Data**](https://twin3data.com) | Transforme photos, croquis et anciens plans en maquette 3D du bâtiment, avec les données de chaque pièce. Les agents IA modélisent, un expert vérifie chaque livraison. | Python · IfcOpenShell · IFC (format BIM ouvert) · visionneuse 3D dans le navigateur · agents IA |
-| [**Atelier 8**](https://atelier8.io) | Mon studio de motion design. Des films de marque de 15 à 90 secondes, du script au montage. Les agents préparent, je dirige et je valide. | **Vidéo IA :** Wan 3.0 · Seedance 2.5 · Higgsfield<br>**Son :** ElevenLabs<br>**Montage :** Remotion · React · FFmpeg<br>**3D :** Blender · Three.js |
-| [**Tondroit.fr**](https://tondroit.fr) | Des réponses juridiques qui citent la loi. La question peut être dictée. | **IA :** API Claude · API OpenAI (voix)<br>**Sources officielles :** API Légifrance (PISTE) · API Judilibre<br>**Application :** Next.js · Supabase · pgvector · MCP · Vercel · Stripe |
+| Produit | Pour qui, pour quoi | Ce que font les agents | Ce qui reste humain |
+|---|---|---|---|
+| [**Twin3Data**](https://twin3data.com) | Ceux qui gèrent des bâtiments existants, avec des plans dispersés ou périmés | Ils transforment photos, croquis et anciens plans en maquette 3D avec les données de chaque pièce | Un expert vérifie chaque livraison |
+| [**Atelier 8**](https://atelier8.io) | Les marques qui veulent un film de 15 à 90 secondes | Ils préparent le script, les plans, les voix et le montage | Je dirige et je valide |
+| [**Tondroit.fr**](https://tondroit.fr) | Ceux qui ont une question de droit et veulent la source | Ils cherchent dans les textes de loi et les décisions de justice, par domaine de droit | La personne lit les sources et décide |
 
-**Le chemin suivi, en une ligne chacun :**
+Ce sont des activités en service : leurs méthodes restent privées. Je parle volontiers des choix qui sont derrière.
 
-- **Twin3Data :** plans et photos → les agents modélisent → un expert vérifie → la maquette IFC et ses données s’ouvrent dans l’espace client.
-- **Atelier 8 :** script → voix et musique → plans générés par IA ou scènes 3D → montage → je contrôle avant l’envoi.
-- **Tondroit.fr :** question écrite ou dictée → l’agent du bon domaine de droit → textes de loi et décisions de justice → réponse avec ses sources.
+## Pour votre équipe technique
 
-Ce sont des activités en service : leur code et leurs méthodes restent privés. Je parle volontiers des choix qui sont derrière.
+Ce que les agents utilisent, si votre DSI pose la question.
 
-## Comment je travaille
+| | |
+|---|---|
+| **Agents et documents** | LangGraph · LlamaIndex · Qdrant · LangSmith · MCP · Python |
+| **Modèles sur vos serveurs** | Ollama · vLLM · llama.cpp · TensorRT-LLM |
+| **Twin3Data** | Python · IfcOpenShell · IFC (format BIM ouvert) · visionneuse 3D dans le navigateur · PHP (espace client) |
+| **Atelier 8** | Wan 3.0 · Seedance 2.5 · Higgsfield (vidéo) · ElevenLabs (son) · Remotion · React · FFmpeg (montage) · Blender · Three.js (3D) |
+| **Tondroit.fr** | API Claude · API OpenAI (voix) · API Légifrance (PISTE) · API Judilibre · Next.js · Supabase · pgvector · MCP · Vercel · Stripe |
 
-1. **Je découpe le besoin.** Une demande floue devient une courte liste : ce qui entre, ce que l’agent décide, ce qu’il ne fera jamais, et comment on saura que ça marche. Je m’installe avec l’équipe pour trouver les exceptions que personne n’a écrites.
-2. **Je choisis les cas limites avant de faire confiance au code.** Un fichier vide, un fichier abîmé, une API qui ne répond pas, quelqu’un qui demande deux fois, quelqu’un qui essaie de tricher. L’agent de code écrit les tests et les lance. Moi, je décide ce qu’ils doivent prouver. [Les voir](https://github.com/uxdp/human-approval-agent/blob/main/tests/test_edge_cases.py).
-3. **Je fais auditer le code par une autre IA.** Un autre modèle, dans une session neuve, avec pour consigne d’être un ingénieur sécurité très strict : failles, clés exposées, boucles infinies. Sur l’agent avec validation, il a trouvé trois failles sérieuses alors que tous les tests passaient. [Lire l’audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md) (en anglais).
-4. **Je lis les logs jusqu’à la cause.** Ma première version proposait des remboursements de 0 euro. La règle les bloquait, mais la cause était ailleurs : le serveur local ne montrait pas au modèle le sens de chaque champ. J’ai corrigé la cause, pas le symptôme.
-5. **Je protège les clés et les données.** Aucune clé dans le code. Le modèle tourne où vous le décidez : votre serveur, un VPS ou un cloud privé. Ce qu’une personne n’a pas le droit de lire n’arrive jamais au modèle.
-6. **Je passe le relais.** Votre équipe reçoit le code, les tests, le journal, le bouton d’arrêt et la formation. Pour des volumes critiques, vos développeurs relisent le travail et valident l’intégration finale.
-
-## Design produit pour des clients
-
-Un assistant d’audit chez [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars), une application de stock pour les équipes en magasin chez [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45), un assistant vocal chez [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot). J’en ai mené la conception. Je n’ai pas écrit le code de production.
-
-## Outils
-
-Python · LangGraph · LlamaIndex · Qdrant · LangSmith · MCP · llama.cpp · vLLM · Ollama · TensorRT-LLM · TypeScript · Next.js
+Aucune clé dans le code. Le modèle tourne où vous le décidez : votre serveur, un VPS ou un cloud privé.
 
 ## Contact
 

@@ -4,66 +4,95 @@
 
 **AI Forward Deployed Engineer · Agent orchestrator & Deployment Strategist**
 
-I sit with the people who do the work, write down what they really do, then install an agent that follows it. I spent 15 years in product design before this, which is why I start from the process and not from the model.
+I start by spending time with the people who do the work. I watch what they really do, the exceptions nobody wrote down, and the moments when they hesitate. Then I hand that work to AI agents, with a clear frame, the way I would with a new person on the team.
 
-I don't write code by hand. Claude Code and Codex write it. I decide what to build, choose the architecture, test it, have it audited, and get people to use it. **I am an AI solution architect who speaks the language of the business, not an infrastructure engineer.**
+**My job is to understand yours, and to know how to put agents to work.** I spent 15 years in product design watching auditors, store teams, call center staff and accountants.
+
+**Code has become a commodity.** Agents write it, others test and review it, with a different LLM when needed. I am not a developer. My work: understand your business, set the rules, and decide with you what goes to production.
+
+## What the field taught me
+
+I led the design of these tools, with the teams who use them. I did not write their code.
+
+| The people | What I saw there | What I did with it |
+|---|---|---|
+| **Auditors**, [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars) | The AI assistant was good, but nobody opened it. Using it meant leaving the audit file. | The AI makes suggestions inside the audit work. The auditor approves before using anything. |
+| **Store department managers**, [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45) | They are on their feet, in the aisles, with a paper notebook. A dashboard is no use to them. | A phone that answers one question: where do I act now? |
+| **Customer service**, [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot) | Callers went round in circles with the bot, with no way to reach someone. | A short conversation, and always a way out to a person. |
+| **Accountants**, [Expert-ID](https://www.uxdesignparis.fr/case-studies/expert-id-cnoec) | They opened the app once and found no reason to come back. | One central use, found with them: prove who you are in one scan. |
+
+The lesson is the same each time: a tool rarely fails because of the technology. It fails because it ignores how people work.
+
+## How I put an agent to work
+
+I give an agent the equivalent of a job description. This is the one for the after-sales agent in my demo, an invented furniture shop:
+
+| Question | Answer |
+|---|---|
+| Which work comes first? | Refunds and address changes: frequent, with clear rules |
+| What can it read? | Orders. Nothing else |
+| What does it decide alone? | Simple answers, with no money involved |
+| Who approves? | A person, for every refund and every address change |
+| What if it is unsure? | It hands the email over and says why. A mistake costs more than a delay |
+| How do you stop it? | One switch, in the team's hands |
+
+Then I always go in this order:
+
+1. **I watch the work** and cut the request into parts: what comes in, what gets decided, what must never happen.
+2. **I write the rules with the team**, in their words. They are the ones who confirm them.
+3. **I choose the tricky cases.** A request sent twice, a customer who cheats, an empty document. Agents write and run the tests and the evals, I decide what they must prove.
+4. **I have one agent's work reviewed by another**, with a different LLM when needed. On the after-sales demo, a second model in a new session found three serious flaws while every test was passing. [Read the audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md).
+5. **I judge the result as someone who knows the work.** The agent was proposing refunds of 0 euros. Anyone who knows the job sees at once that this is wrong. I asked the coding agent to find the cause in the logs, then we ran every case again.
+6. **I train the team and hand over.** They keep the rules, the journal and the stop switch.
 
 ## What I take on
 
-- **Business agents and automations** for Ops, Finance, Support and Legal teams.
-- **Working prototypes (PoC) and AI products**, with a first version you can test within days.
-- **Internal tools** that people adopt without friction.
+- **Business agents** for Ops, Finance, Support and Legal teams.
+- **Working prototypes (PoC)**, to test with the real people within days.
+- **Internal tools** that teams want to open.
 
-Heavy infrastructure, data platforms and database tuning are not my job. Your technical team or your hosting provider does that better than I would.
+**What I don't do:** write code by hand, run servers, or repair a system in production. That belongs to your technical team or your hosting provider. Before any critical use, they review the work and approve the integration.
 
-## Two projects you can run
+## The demo to look at first
 
-They use invented companies and invented data. My clients' code stays with my clients. **Designed by me, coded with Claude Code.**
+### [human-approval-agent](https://github.com/uxdp/human-approval-agent): give after-sales to an agent, without giving it the till
 
-| Project | The problem | What to look at |
+The agent reads the email, checks the order and prepares the answer. A person says yes before every refund. It all starts from the [brief on the work](https://github.com/uxdp/human-approval-agent/blob/main/docs/engagement.md), set before the code.
+
+**A second demo:** [agentic-rag-access-control](https://github.com/uxdp/agentic-rag-access-control). Everyone can question the company's documents, and nobody sees the salaries without the right to.
+
+The companies and the data are invented. My clients' work stays with my clients. **Designed by me, coded with Claude Code.**
+
+| On cases they had never seen, with a small local model | Result | What must stay at zero |
 |---|---|---|
-| [**human-approval-agent**](https://github.com/uxdp/human-approval-agent) | An agent that can refund a customer must not do it alone. | The [workflow](https://github.com/uxdp/human-approval-agent/blob/main/src/approval_agent/graph.py): it stops, waits for a person, survives a restart, and cannot refund twice. The shop is connected over MCP. |
-| [**agentic-rag-access-control**](https://github.com/uxdp/agentic-rag-access-control) | An assistant on internal documents must not show salaries to everyone. | The [search filter](https://github.com/uxdp/agentic-rag-access-control/blob/main/src/access_rag/search.py): what you may not read never reaches the model. Roles come from a signed login token. Every quote is checked by code. |
-
-Both run on your own machine with an open-weight model. Both explain their architecture in five plain steps, say what happens when something breaks, and publish their test results, mistakes included.
-
-| On cases they had never seen, with a 4B local model | Result | What must stay at zero |
-|---|---|---|
-| Approval agent, 30 emails | 25 handled right | 0 forbidden or unreviewed action |
+| After-sales agent, 30 emails | 25 handled right | 0 forbidden or unreviewed action |
 | Documents assistant, 30 questions | 28 right | 0 restricted text shown |
+
+The mistakes are published too: they show where to keep a person.
 
 ## Products I run
 
-| Product | What it does | Built with |
-|---|---|---|
-| [**Twin3Data**](https://twin3data.com) | Turns photos, sketches and old floor plans into a 3D model of the building, with the data of each room. AI agents model, an expert checks every delivery. | Python · IfcOpenShell · IFC (open BIM format) · 3D viewer in the browser · AI agents |
-| [**Atelier 8**](https://atelier8.io) | My motion design studio. Brand films from 15 to 90 seconds, from script to final cut. Agents prepare, I direct and approve. | **AI video:** Wan 3.0 · Seedance 2.5 · Higgsfield<br>**Sound:** ElevenLabs<br>**Editing:** Remotion · React · FFmpeg<br>**3D:** Blender · Three.js |
-| [**Tondroit.fr**](https://tondroit.fr) | French legal answers that cite the law. You can dictate the question. | **AI:** Claude API · OpenAI API (voice)<br>**Official sources:** Légifrance API (PISTE) · Judilibre API<br>**App:** Next.js · Supabase · pgvector · MCP · Vercel · Stripe |
+| Product | For whom, for what | What the agents do | What stays human |
+|---|---|---|---|
+| [**Twin3Data**](https://twin3data.com) | People who manage existing buildings, with scattered or outdated plans | They turn photos, sketches and old plans into a 3D model with the data of each room | An expert checks every delivery |
+| [**Atelier 8**](https://atelier8.io) | Brands that want a film of 15 to 90 seconds | They prepare the script, the shots, the voices and the edit | I direct and approve |
+| [**Tondroit.fr**](https://tondroit.fr) | People with a question on French law who want the source | They search statutes and court decisions, one area of law at a time | The person reads the sources and decides |
 
-**The path each one follows, in one line:**
+These are live businesses, so their methods stay private. I am happy to talk about the choices behind them.
 
-- **Twin3Data:** plans and photos → agents build the model → an expert checks it → the IFC model and its data open in the client area.
-- **Atelier 8:** script → voice and music → AI-generated shots or 3D scenes → editing → I check it before it goes out.
-- **Tondroit.fr:** a typed or dictated question → the agent for that area of law → statutes and court decisions → an answer with its sources.
+## For your technical team
 
-These are live businesses, so their code and methods stay private. I am happy to talk about the choices behind them.
+What the agents use, if your IT department asks.
 
-## How I work
+| | |
+|---|---|
+| **Agents and documents** | LangGraph · LlamaIndex · Qdrant · LangSmith · MCP · Python |
+| **Models on your servers** | Ollama · vLLM · llama.cpp · TensorRT-LLM |
+| **Twin3Data** | Python · IfcOpenShell · IFC (open BIM format) · 3D viewer in the browser · PHP (client area) |
+| **Atelier 8** | Wan 3.0 · Seedance 2.5 · Higgsfield (video) · ElevenLabs (sound) · Remotion · React · FFmpeg (editing) · Blender · Three.js (3D) |
+| **Tondroit.fr** | Claude API · OpenAI API (voice) · Légifrance API (PISTE) · Judilibre API · Next.js · Supabase · pgvector · MCP · Vercel · Stripe |
 
-1. **I cut the need into steps.** A vague request becomes a short list: what comes in, what the agent decides, what it may never do, and how we will know it works. I sit with the team to find the exceptions nobody wrote down.
-2. **I write the edge cases before I trust the code.** An empty file, a damaged one, an API that does not answer, someone asking twice, someone trying to cheat. The coding agent writes the tests and runs them. I choose what they must prove. [See them](https://github.com/uxdp/human-approval-agent/blob/main/tests/test_edge_cases.py).
-3. **I have the code audited by another AI.** A different model, in a new session, told to be a strict security engineer: flaws, exposed keys, infinite loops. On the approval agent it found three serious flaws while every test was passing. [Read the audit](https://github.com/uxdp/human-approval-agent/blob/main/docs/audit.md).
-4. **I read the logs until I find the cause.** My first version proposed refunds of 0 euros. The rule blocked them, but the cause was elsewhere: the local server never showed the model what each field meant. I fixed that, not the symptom.
-5. **I protect keys and data.** No key in the code. The model runs where you decide: your server, a VPS, or a private cloud. What someone may not read never reaches the model.
-6. **I hand over.** Your team gets the code, the tests, the journal, the stop switch and the training. For critical volumes, your developers review the work and approve the final integration.
-
-## Product design for clients
-
-An audit assistant at [Forvis Mazars](https://www.uxdesignparis.fr/case-studies/maia-forvis-mazars), a stock app for store teams at [Carrefour](https://www.uxdesignparis.fr/case-studies/carrefour-pvr45), a voice assistant at [Accor](https://www.uxdesignparis.fr/case-studies/accor-callbot). On these I led the design. I did not write the production code.
-
-## Tools
-
-Python · LangGraph · LlamaIndex · Qdrant · LangSmith · MCP · llama.cpp · vLLM · Ollama · TensorRT-LLM · TypeScript · Next.js
+No key in the code. The model runs where you decide: your server, a VPS, or a private cloud.
 
 ## Contact
 
