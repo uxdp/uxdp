@@ -81,6 +81,7 @@ Les erreurs sont publiées aussi : elles disent où garder une personne.
 
 | Produit | Pour qui, pour quoi | Ce que font les agents | Ce qui reste humain |
 |---|---|---|---|
+| [**Twin3Data**](https://twin3data.com) | Ceux qui gèrent des bâtiments existants, avec des plans dispersés ou périmés | Ils transforment photos, croquis et anciens plans en maquette 3D avec les données de chaque pièce | Un expert vérifie chaque livraison |
 | [**Atelier 8**](https://atelier8.io) | Les marques qui veulent un film de 15 à 90 secondes | Ils préparent le script, les plans, les voix et le montage | Je dirige et je valide |
 | [**Tondroit.fr**](https://tondroit.fr) | Ceux qui ont une question de droit et veulent la source | Ils cherchent dans les textes de loi et les décisions de justice, par domaine de droit | La personne lit les sources et décide |
 
@@ -94,6 +95,7 @@ Ce que les agents utilisent, si votre DSI pose la question.
 |---|---|
 | **Agents et documents** | LangGraph · LlamaIndex · Qdrant · LangSmith · MCP · Python |
 | **Modèles sur vos serveurs** | Ollama · llama.cpp |
+| **Twin3Data** | Python · IfcOpenShell · IFC (format BIM ouvert) · visionneuse 3D dans le navigateur · PHP (espace client) |
 | **Atelier 8** | Wan 3.0 · Seedance 2.5 · Higgsfield (vidéo) · ElevenLabs (son) · Remotion · React · FFmpeg (montage) · Blender · Three.js (3D) |
 | **Tondroit.fr** | API Claude · API OpenAI (voix) · API Légifrance (PISTE) · API Judilibre · Next.js · Supabase · pgvector · MCP · Vercel · Stripe |
 
